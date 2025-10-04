@@ -1,0 +1,1 @@
+Specficacoes do projeto AdsetManagement.API
